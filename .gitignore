@@ -1,0 +1,11 @@
+echo "
+# dependencies
+node_modules/
+# builds
+dist/
+.next/
+out/
+# environment files
+.env
+.env.local
+" >> .gitignore
